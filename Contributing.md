@@ -1,5 +1,9 @@
 # Contributing
 
+- Branch off & Submit Pull Requests [develop](https://github.com/0xLeif/SwiftUIKit/tree/develop)
+- Xcode formatting is used as the standard
+- Branch names should use the ticket number (Example: **feature/suik-32-IssueName** or **bug/suik-56-BugIssueName**)
+
 Join the oneleif Discord to chat about the project! 
 
 # [Join oneleif](https://discord.gg/wkekGe3)
